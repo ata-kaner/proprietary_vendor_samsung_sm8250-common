@@ -409,8 +409,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vpp@1.2 \
     vendor.qti.hardware.vpp@1.3 \
     vendor.samsung.hardware.bluetooth@2.0 \
-    vendor.samsung.hardware.radio-V1-ndk \
-    vendor.samsung.hardware.radio.channel-V1-ndk \
     vendor.samsung.hardware.thermal@1.0 \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDAD_Encoder_so \
     vendor_lib_rfsa_adsp_libQ6MSFR_manager_skel_so \
