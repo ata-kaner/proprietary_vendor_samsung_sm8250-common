@@ -175,7 +175,10 @@ PRODUCT_PACKAGES += \
     audio.primary.kona \
     sound_trigger.primary.kona \
     vendor.qti.hardware.audiohalext@1.0-impl \
+    lib_SoundAlive_3DPosition_ver202 \
+    lib_SoundAlive_AlbumArt_ver105 \
     lib_SoundAlive_SRC384_ver320 \
+    lib_SoundAlive_play_plus_ver400 \
     lib_soundaliveresampler \
     liba2dpoffload \
     libacdb-fts \
@@ -221,6 +224,9 @@ PRODUCT_PACKAGES += \
     libwvdrmengine \
     libasphere \
     libaudioeffectoffload \
+    libaudiosaplus_sec \
+    libmysound \
+    libmyspace \
     libqcbassboost \
     libqcreverb \
     libqcvirt \
