@@ -173,7 +173,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qseecom@1.0 \
     vendor.qti.latency@2.0 \
     btaudio_offload_if \
-    audio.primary.kona \
     sound_trigger.primary.kona \
     vendor.qti.hardware.audiohalext@1.0-impl \
     lib_SoundAlive_3DPosition_ver202 \
@@ -182,7 +181,6 @@ PRODUCT_PACKAGES += \
     lib_SoundAlive_play_plus_ver400 \
     lib_SoundBooster_ver1050 \
     lib_soundaliveresampler \
-    liba2dpoffload \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -190,22 +188,13 @@ PRODUCT_PACKAGES += \
     libadm \
     libadpcmdec \
     libaudcal \
-    libaudio_log_utils \
-    libaudio_soundtrigger \
     libaudioconfigstore \
     libaudioparsers \
-    libbatterylistener \
     libbluetooth_audio_session_qti \
-    libcirrusspkrprot \
-    libcomprcapture \
-    libexthwplugin \
     libgcs-calwrapper \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
-    libhdmiedid \
-    libhdmipassthru \
-    libhfp \
     libmulawdec \
     libqcodec2_base \
     libqcodec2_basecodec \
@@ -214,14 +203,9 @@ PRODUCT_PACKAGES += \
     libqcodec2_utils \
     libqcodec2_v4l2codec \
     libqtigef \
-    libsamsungVoipResampler \
     libsecaudiocoreutils \
     libsecaudioinfo \
-    libsndmonitor \
     libspatializerparamstorage \
-    libspeakercalibration \
-    libspkrprot \
-    libsurround_3mic_proc \
     libwvhidl \
     libwvdrmengine \
     libasphere \
